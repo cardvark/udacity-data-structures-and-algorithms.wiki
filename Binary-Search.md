@@ -4,7 +4,7 @@
 ## Overview
 For a given array `input_array` and a given value `value`, find the index of the location of the `value` in the `input_array`, or return `-1` if not found.
 
-Binary search functions by dividing the `input_array` in half and comparing the `value` against the `mid_point`.
+A binary search functions works by looking at the middle of the `input_array` and comparing the `value` against the `mid_point`.
 
 If `value > mid_point`, then check the upper half of the `input_array`.  If less than, check the lower.
 
