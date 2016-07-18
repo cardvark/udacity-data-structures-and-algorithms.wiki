@@ -2,7 +2,7 @@
 [Link](https://github.com/cardvark/udacity-data-structures-and-algorithms/blob/master/linked_list.py)
 
 ## Overview
-A linked list is a data structure in which each element in the list contains at least two pieces of information:
+A (singly) linked list is a data structure in which each element in the list contains at least two pieces of information:
 * The value / data of the element that is being stored, and
 * The info (variable name, memory pointer) of the next item in the list.
 
@@ -13,7 +13,8 @@ By comparison, an array contains location information on each element with an in
 A linked list simply requires updating two elements - the element being inserted to the next element in the linked list, and the previous element to now point at the new element.
 
 ## Code
-Python does not inherently include code for linked lists - so Udacity had us create a Class to instantiate linked list objects.
+Python does not inherently include code for linked lists - so Udacity had us create Classes for linked list and element objects.
+
 
 ```python
 class Element(object):
