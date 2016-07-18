@@ -1,5 +1,5 @@
 ## File
-[Link](https://github.com/cardvark/udacity-data-structures-and-algorithms/blob/master/binary-search.py)
+[Link](https://github.com/cardvark/udacity-data-structures-and-algorithms/blob/master/binary_search.py)
 
 ## Overview
 For a given `input_array` and a given `value`, find the index of the location of the `value` in the `input_array`, or return `-1` if not found.
