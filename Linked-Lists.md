@@ -1,5 +1,5 @@
 ## File
-[Link](https://github.com/cardvark/udacity-data-structures-and-algorithms/blob/master/linked-list.py)
+[Link](https://github.com/cardvark/udacity-data-structures-and-algorithms/blob/master/linked_list.py)
 
 ## Overview
 A linked list is a data structure in which each element in the list contains at least two pieces of information:
