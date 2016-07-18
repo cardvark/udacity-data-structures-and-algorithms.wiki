@@ -7,4 +7,4 @@
 
 
 ## Algorithms
-* Binary Search
+* [Binary Search](https://github.com/cardvark/udacity-data-structures-and-algorithms/wiki/Binary-Search)
