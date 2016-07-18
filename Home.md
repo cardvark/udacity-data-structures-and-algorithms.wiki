@@ -1,7 +1,7 @@
 # Sections:
 
 ## Data structures:
-* Linked Lists
+* [Linked Lists](https://github.com/cardvark/udacity-data-structures-and-algorithms/wiki/Linked-Lists)
 * Stacks
 * Queues
 
