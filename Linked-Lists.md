@@ -12,6 +12,17 @@ By comparison, an array contains location information on each element with an in
 
 A linked list simply requires updating two elements - the element being inserted to the next element in the linked list, and the previous element to now point at the new element.
 
+
+In a singly linked list, each element is tied only to the next element in the list.  
+* A -> B -> C
+
+To insert a new element, you need to have the new element point to the next element, and the previous element point to the new element.
+
+Insert X between B & C:
+* X -> C
+* B -> X
+* A -> B -> X -> C
+
 ## Code
 Python does not inherently include code for linked lists - so Udacity had us create Classes for linked list and element objects.
 
